@@ -1,7 +1,8 @@
+
 using UnityEngine;
 
 public class ObjetoEditor : MonoBehaviour
 {
-    // Índice del objeto dentro del inventario
+    // Índice del objeto en el inventario
     public int indiceInventario;
 }
